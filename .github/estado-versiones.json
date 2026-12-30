@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "actualizado_utc": "2026-11-14T17:18:03+00:00",
+  "actualizado_utc": "2026-12-30T18:42:19+00:00",
   "fuentes": {
     "30667": {
       "id_norma": "30667",
@@ -225,10 +225,10 @@
       "marcador": "Ley N.º 21.770, que establece una Ley Marco de Autorizaciones Sectoriales e introduce modificaciones a los cuerpos legales que indica. Selección: títulos I a VIII y disposiciones transitorias.",
       "titulo_bcn": "ESTABLECE UNA LEY MARCO DE AUTORIZACIONES SECTORIALES E INTRODUCE MODIFICACIONES A LOS CUERPOS LEGALES QUE INDICA",
       "vigencia_actual": {
-        "desde": "2025-09-29",
+        "desde": "2026-12-24",
         "hasta": "",
-        "tipo": "3",
-        "descripcion": "Única"
+        "tipo": "2",
+        "descripcion": "Última Versión"
       },
       "vigencias": [
         {
@@ -236,6 +236,18 @@
           "hasta": "",
           "tipo": "3",
           "descripcion": "Única"
+        },
+        {
+          "desde": "2025-09-29",
+          "hasta": "2026-12-23",
+          "tipo": "0",
+          "descripcion": "Texto Original"
+        },
+        {
+          "desde": "2026-12-24",
+          "hasta": "",
+          "tipo": "2",
+          "descripcion": "Última Versión"
         }
       ],
       "fecha_version": "2025-09-29",
@@ -245,7 +257,7 @@
         "presente": false,
         "alertas": []
       },
-      "huella": "76846d4efa1d568b6e5e676a8109f8e9807aeb0cf3ebb269ce6d690934e80ed5",
+      "huella": "3b6cd29ecf6bd84718247b22f30a6aa0b3b206157176442ad3b4f40a030fda09",
       "estado": {
         "derogado": false,
         "derogacion_tacita": [],
